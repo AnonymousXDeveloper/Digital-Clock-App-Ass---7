@@ -1,0 +1,35 @@
+/* Reset default margin & padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom right, #00c6ff, #0072ff);
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clock-container {
+  background-color: #000000;
+  color: white;
+  padding: 20px 40px;
+  border-radius: 15px;
+  box-shadow: 0 20px 20px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+#time {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+#date {
+  font-size: 16px;
+  color: #c3c3c3;
+}
